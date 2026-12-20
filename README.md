@@ -1,4 +1,15 @@
-
+> [!IMPORTANT]
+> **dbfriend has been rewritten in Rust as [Jumbo](https://github.com/jesperfjellin/jumbo).**
+> dbfriend is no longer developed. New features and fixes go into Jumbo.
+>
+> Jumbo is much faster and uses far less memory. Loading an updated file of 1.2 million roads into
+> an existing table took 147 seconds and 8.1 GB of memory with dbfriend, and 11 seconds and 43 MB
+> with Jumbo.
+>
+> Jumbo is not a drop-in replacement. `dbfriend me gis roads.gpkg` becomes
+> `jumbo load roads.gpkg -U me -d gis`, and some options have changed. Jumbo does not read KML or
+> GML, and it has no automatic backups or `--deploy` folder monitoring. See the
+> [Jumbo README](https://github.com/jesperfjellin/jumbo#readme).
 
 <div align="center">
   <img src="./images/Utqr-wts.png" alt="Project Logo" width="250"/>
